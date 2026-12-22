@@ -1,0 +1,41 @@
+{
+  "name": "admob-assistant-os",
+  "owner": {
+    "name": "AdMob Assistant OS"
+  },
+  "metadata": {
+    "description": "Expert-level AdMob monetization plugins built from Google's Q4 2026 holiday revenue deck + official docs"
+  },
+  "plugins": [
+    {
+      "name": "admob-core",
+      "source": "./plugins/admob-core",
+      "description": "OS kernel: orchestrator, revenue strategist, shared AdMob knowledge, audit/plan/checklist commands."
+    },
+    {
+      "name": "admob-android",
+      "source": "./plugins/admob-android",
+      "description": "Kotlin + GMA Next-Gen SDK engineering: migration, preloading, large anchored adaptive banners, native video, app open."
+    },
+    {
+      "name": "admob-unity",
+      "source": "./plugins/admob-unity",
+      "description": "Unity (C#) AdMob engineering: Next-Gen setup, preloading, native video."
+    },
+    {
+      "name": "admob-mediation",
+      "source": "./plugins/admob-mediation",
+      "description": "Bidding and mediation optimization: SDK bidder matrix, A/B staged rollouts, eCPM health."
+    },
+    {
+      "name": "admob-policy-shield",
+      "source": "./plugins/admob-policy-shield",
+      "description": "Policy, invalid-traffic and brand-safety gate with Ad Review Center playbooks and placement scanning hook."
+    },
+    {
+      "name": "admob-vertical-packs",
+      "source": "./plugins/admob-vertical-packs",
+      "description": "Monetization playbooks for AI apps, Drama Shorts and games."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "admob-mediation",
+  "version": "1.0.0",
+  "description": "Bidding and mediation optimization: SDK bidder matrix, A/B staged rollouts, eCPM health.",
+  "keywords": [
+    "admob",
+    "monetization",
+    "ads"
+  ]
+}

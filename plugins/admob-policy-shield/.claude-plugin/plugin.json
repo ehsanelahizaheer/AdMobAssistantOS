@@ -1,0 +1,10 @@
+{
+  "name": "admob-policy-shield",
+  "version": "1.0.0",
+  "description": "Policy, invalid-traffic and brand-safety gate with Ad Review Center playbooks and placement scanning hook.",
+  "keywords": [
+    "admob",
+    "monetization",
+    "ads"
+  ]
+}
