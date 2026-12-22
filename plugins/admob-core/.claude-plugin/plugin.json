@@ -1,0 +1,10 @@
+{
+  "name": "admob-core",
+  "version": "1.0.0",
+  "description": "OS kernel: orchestrator, revenue strategist, shared AdMob knowledge, audit/plan/checklist commands.",
+  "keywords": [
+    "admob",
+    "monetization",
+    "ads"
+  ]
+}

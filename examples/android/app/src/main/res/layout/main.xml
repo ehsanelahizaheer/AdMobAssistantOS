@@ -1,0 +1,1 @@
+<LinearLayout><Button android:id="@+id/next"/><com.google.android.gms.ads.AdView android:layout_height="90dp"/></LinearLayout>

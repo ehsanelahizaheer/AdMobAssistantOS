@@ -1,0 +1,10 @@
+{
+  "name": "admob-android",
+  "version": "1.0.0",
+  "description": "Kotlin + GMA Next-Gen SDK engineering: migration, preloading, large anchored adaptive banners, native video, app open.",
+  "keywords": [
+    "admob",
+    "monetization",
+    "ads"
+  ]
+}

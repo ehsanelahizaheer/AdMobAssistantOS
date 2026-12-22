@@ -1,0 +1,10 @@
+{
+  "name": "admob-unity",
+  "version": "1.0.0",
+  "description": "Unity (C#) AdMob engineering: Next-Gen setup, preloading, native video.",
+  "keywords": [
+    "admob",
+    "monetization",
+    "ads"
+  ]
+}
