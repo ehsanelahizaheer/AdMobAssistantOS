@@ -1,10 +1,16 @@
 {
   "name": "admob-policy-shield",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Policy, invalid-traffic and brand-safety gate with Ad Review Center playbooks and placement scanning hook.",
+  "author": {
+    "name": "E3 AI Technologies"
+  },
+  "license": "MIT",
   "keywords": [
     "admob",
     "monetization",
     "ads"
-  ]
+  ],
+  "homepage": "https://github.com/ehsanelahizaheer/AdMobAssistantOS",
+  "repository": "https://github.com/ehsanelahizaheer/AdMobAssistantOS"
 }

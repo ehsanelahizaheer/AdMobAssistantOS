@@ -1,5 +1,5 @@
 # Sources and verification status
-Deck: https://services.google.com/fh/files/misc/holidayrevenueopp.pdf (47 slides; text in docs/deck-extract.txt)
+Deck: https://services.google.com/fh/files/misc/holidayrevenueopp.pdf (47 slides). The deck is Google's own material, so this repo links to it and does not copy its text.
 
 ## Verified against official docs (fetched Dec 2026)
 - Next-Gen quick start/migration: https://developers.google.com/admob/android/next-gen/quick-start , /migration — artifact `com.google.android.libraries.ads.mobile.sdk:ads-mobile-sdk:1.7.0`, `MobileAds.initialize`, `InitializationConfig.Builder`, background-thread requirement.
