@@ -4,7 +4,7 @@ A Claude Code plugin marketplace that turns Google's *"Master the holiday rush" 
 
 ## Install
 ```
-/plugin marketplace add ./admob-assistant-os
+/plugin marketplace add ehsanelahizaheer/AdMobAssistantOS
 /plugin install admob-core@admob-assistant-os   # plus any of the below
 ```
 | Plugin | Agents | Highlights |
@@ -21,4 +21,10 @@ Start with `/admob-audit`, then `/admob-plan`. The orchestrator routes work and 
 ## Honesty notes
 - Deck figures are Google-reported; case studies are not guarantees. PiP, large anchored adaptive banners and native video are **open beta** per the deck.
 - See `SOURCES.md` for what was verified against developers.google.com and what is still unverified (notably Unity preloader API names, Next-Gen preloader import paths).
-- `docs/deck-extract.txt` is the raw text of the deck.
+- The deck itself is linked in `SOURCES.md`; its text is not copied into this repo.
+
+## Disclaimer
+AdMob Assistant OS is an independent project. It is not affiliated with, endorsed by or sponsored by Google. AdMob and Google Mobile Ads are trademarks of Google LLC.
+
+## License
+[MIT](LICENSE) © 2026 E3 AI Technologies

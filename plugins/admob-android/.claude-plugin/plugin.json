@@ -1,10 +1,16 @@
 {
   "name": "admob-android",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Kotlin + GMA Next-Gen SDK engineering: migration, preloading, large anchored adaptive banners, native video, app open.",
+  "author": {
+    "name": "E3 AI Technologies"
+  },
+  "license": "MIT",
   "keywords": [
     "admob",
     "monetization",
     "ads"
-  ]
+  ],
+  "homepage": "https://github.com/ehsanelahizaheer/AdMobAssistantOS",
+  "repository": "https://github.com/ehsanelahizaheer/AdMobAssistantOS"
 }

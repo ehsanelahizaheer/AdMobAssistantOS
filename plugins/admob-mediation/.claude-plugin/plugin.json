@@ -1,10 +1,16 @@
 {
   "name": "admob-mediation",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Bidding and mediation optimization: SDK bidder matrix, A/B staged rollouts, eCPM health.",
+  "author": {
+    "name": "E3 AI Technologies"
+  },
+  "license": "MIT",
   "keywords": [
     "admob",
     "monetization",
     "ads"
-  ]
+  ],
+  "homepage": "https://github.com/ehsanelahizaheer/AdMobAssistantOS",
+  "repository": "https://github.com/ehsanelahizaheer/AdMobAssistantOS"
 }

@@ -2,7 +2,7 @@
   "hooks": {
     "PostToolUse": [
       { "matcher": "Edit|Write",
-        "hooks": [ { "type": "command", "command": "bash ${CLAUDE_PLUGIN_ROOT}/scripts/policy-scan.sh . | head -20" } ] }
+        "hooks": [ { "type": "command", "command": "bash \"${CLAUDE_PLUGIN_ROOT}/scripts/policy-scan.sh\" . | head -20" } ] }
     ]
   }
 }
